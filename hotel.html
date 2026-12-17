@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf6">
+  <meta name="description" content="Explore sample Qatar hotel rooms, facilities, photos and an illustrative booking estimate with Wanderly.">
+  <title>Qatar Hotel Stay — Wanderly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Kaushan+Script&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="theme.js?v=2"></script>
+  <link rel="stylesheet" href="styles.css?v=24">
+  <script src="site-data.js?v=11" defer></script>
+  <script src="script.js?v=11" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg container" aria-label="Main navigation">
+      <a class="brand navbar-brand" href="index.html" aria-label="Wanderly home"><span class="brand-mark">w.</span><span>Wanderly<span class="brand-period">.</span></span></a>
+      <button class="menu-toggle navbar-toggler" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span></button>
+      <div class="primary-navigation collapse navbar-collapse" id="primary-navigation"><div class="navbar-nav ms-auto align-items-lg-center">
+        <a class="nav-link" href="index.html">Home</a><a class="nav-link" href="destinations.html">Destinations</a><a class="nav-link active" aria-current="page" href="booking.html#hotels">Hotels</a><a class="nav-link" href="booking.html#packages">Packages</a><a class="nav-link" href="about.html">About</a><a class="nav-link" href="contact.html">Contact</a><a class="button button-dark nav-cta" href="account.html">Sign in <span aria-hidden="true">↗</span></a>
+      </div></div>
+    </nav>
+  </header>
+  <main id="hotel-detail">
+    <section class="hotel-detail-shell container section-pad" id="hotel-detail-content">
+      <nav class="hotel-breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="booking.html#hotels">Qatar stays</a><span aria-hidden="true">/</span><span id="hotel-area">Hotel</span></nav>
+      <div class="hotel-detail-heading">
+        <div><p class="section-kicker">A THOUGHTFUL PLACE TO LAND · DEMO LISTING</p><h1 id="hotel-name">Qatar hotel stay</h1><p id="hotel-location" class="hotel-detail-location"></p></div>
+        <div class="hotel-detail-rating"><span aria-hidden="true">★</span> <strong id="hotel-rating">Sample rating</strong><small>Illustrative guest feedback</small></div>
+      </div>
+      <div class="hotel-gallery" id="hotel-gallery" aria-label="Hotel image gallery"></div>
+      <div class="hotel-detail-layout">
+        <div class="hotel-detail-main">
+          <section class="hotel-overview">
+            <p class="section-kicker">THE FEEL OF THE PLACE</p>
+            <h2>A stay that makes <em>room to exhale.</em></h2>
+            <p id="hotel-description" class="body-copy"></p>
+            <ul id="hotel-facilities" class="hotel-facility-list"></ul>
+            <p class="demo-note">This property, its images, facilities, ratings and rates are illustrative demo content—not a verified or bookable hotel.</p>
+          </section>
+          <section class="hotel-rooms-section" aria-labelledby="room-options-title">
+            <div class="section-heading"><div><p class="section-kicker">MAKE YOURSELF AT HOME</p><h2 id="room-options-title">Choose your <em>room.</em></h2></div></div>
+            <div class="hotel-room-options" id="hotel-room-options"></div>
+          </section>
+          <section class="hotel-location-section" aria-labelledby="hotel-location-title">
+            <p class="section-kicker">THE NEIGHBOURHOOD</p>
+            <h2 id="hotel-location-title">Settle into <em id="hotel-location-area">Doha.</em></h2>
+            <p class="body-copy">Area information is indicative demo content. Confirm the exact property address, transport and local access directly with your accommodation before travelling.</p>
+          </section>
+          <section class="hotel-reviews-section" aria-labelledby="hotel-reviews-title">
+            <div class="section-heading"><div><p class="section-kicker">KIND WORDS, STILL IN THE MAKING</p><h2 id="hotel-reviews-title">Guest <em>notes.</em></h2></div></div>
+            <div class="hotel-reviews" id="hotel-reviews"></div>
+            <p class="demo-note">All ratings and review excerpts are fictional examples for this prototype.</p>
+          </section>
+        </div>
+        <aside class="hotel-booking-aside">
+          <form id="hotel-booking-form" class="hotel-booking-panel">
+            <p class="section-kicker">A STARTING POINT, NOT A RESERVATION</p>
+            <h2>Plan your <em>stay.</em></h2>
+            <p class="hotel-availability"><span aria-hidden="true">●</span> Sample stay · live availability not connected</p>
+            <p class="hotel-base-rate">Sample rate from <strong id="hotel-price">₹—</strong></p>
+            <label class="form-label" for="hotel-room">Room type</label>
+            <select class="form-select" id="hotel-room" name="room" required></select>
+            <div class="row g-3 mt-1">
+              <div class="col-6"><label class="form-label" for="hotel-checkin">Check-in</label><input class="form-control" id="hotel-checkin" name="checkin" type="date" required></div>
+              <div class="col-6"><label class="form-label" for="hotel-checkout">Check-out</label><input class="form-control" id="hotel-checkout" name="checkout" type="date" required></div>
+              <div class="col-12"><label class="form-label" for="hotel-guests">Guests</label><input class="form-control" id="hotel-guests" name="guests" type="number" min="1" max="8" value="2" required></div>
+              <div class="col-12"><label class="form-label" for="hotel-guest-name">Your name</label><input class="form-control" id="hotel-guest-name" name="name" type="text" autocomplete="name" maxlength="80" required></div>
+              <div class="col-12"><label class="form-label" for="hotel-guest-email">Email address</label><input class="form-control" id="hotel-guest-email" name="email" type="email" autocomplete="email" maxlength="120" required></div>
+            </div>
+            <div class="hotel-estimate-row"><span>Estimated stay total</span><strong id="hotel-booking-estimate">Choose dates and guests</strong></div>
+            <button class="button button-dark hotel-book-button" type="submit">Book now <span aria-hidden="true">↗</span></button>
+            <p class="form-status" id="hotel-booking-status" role="status" aria-live="polite"></p>
+            <div class="hotel-confirmation" id="hotel-confirmation" role="status" aria-live="polite" hidden></div>
+            <p class="hotel-booking-disclaimer">Demo only. A request is saved on this device. No room is reserved and no payment or email is sent.</p>
+          </form>
+        </aside>
+      </div>
+    </section>
+    <section class="hotel-not-found container section-pad" id="hotel-not-found" hidden>
+      <p class="section-kicker">STAY NOT FOUND</p><h1>Let's find a place<br>to <em>land.</em></h1>
+      <p class="body-copy">That sample hotel link is unavailable. Browse the Qatar stay collection to choose another.</p>
+      <a class="button button-dark" href="booking.html#hotels">Browse Qatar stays <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <footer class="site-footer"></footer>
+</body>
+</html>

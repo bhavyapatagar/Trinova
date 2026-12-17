@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf6">
+  <meta name="description" content="Discover Doha, Qatar — thoughtfully chosen stays, desert escapes and waterfront moments with Wanderly.">
+  <title>Wanderly — Qatar, Your Way</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Kaushan+Script&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="theme.js?v=2"></script>
+  <link rel="stylesheet" href="styles.css?v=24">
+  <script src="site-data.js?v=11" defer></script>
+  <script src="script.js?v=11" defer></script>
+</head>
+<body class="home-page qatar-home">
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg container" aria-label="Main navigation">
+      <a class="brand navbar-brand" href="index.html" aria-label="Wanderly home"><span class="brand-mark">w.</span><span>Wanderly<span class="brand-period">.</span></span></a>
+      <button class="menu-toggle navbar-toggler" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span></button>
+      <div class="primary-navigation collapse navbar-collapse" id="primary-navigation">
+        <div class="navbar-nav ms-auto align-items-lg-center">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          <a class="nav-link" href="destinations.html">Destinations</a>
+          <a class="nav-link" href="#stays">Hotels</a>
+          <a class="nav-link" href="booking.html#packages">Packages</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+          <a class="button button-dark nav-cta" href="account.html">Sign in <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero qatar-hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="https://images.unsplash.com/photo-1669300884869-e6e11c67c031?auto=format&amp;fit=crop&amp;w=2200&amp;q=88" alt="Traditional dhow boats on Doha's waterfront beside the Museum of Islamic Art">
+      <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="https://images.unsplash.com/photo-1669300884869-e6e11c67c031?auto=format&amp;fit=crop&amp;w=1800&amp;q=85" aria-label="Travel film playing over Doha's waterfront">
+        <source src="images/6f95bf934d19df5e3d117dc5e32f4ed1_720w%20(1).mp4" type="video/mp4">
+      </video>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content container">
+        <p class="eyebrow hero-eyebrow"><span class="eyebrow-dot"></span> A little more Qatar</p>
+        <h1 id="hero-title">A warmer way<br>to see <em>Qatar.</em></h1>
+        <p class="hero-copy">From old souq evenings to the quiet line where desert meets sea, find a stay and a story that feel like yours.</p>
+        <a class="button button-light explore-button" href="#discover">Explore Qatar <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-orbit" id="hero-orbit" aria-label="Featured Qatar destinations">
+        <a class="orbit-destination is-selected" href="destinations.html#doha" data-orbit-card="doha"><img src="https://images.unsplash.com/photo-1685113872064-de4180a0ea93?auto=format&amp;fit=crop&amp;w=500&amp;q=82" alt=""><span class="orbit-place">Doha</span><span class="orbit-country">City & culture</span></a>
+        <a class="orbit-destination" href="destinations.html#lusail" data-orbit-card="lusail"><img src="https://images.unsplash.com/photo-1700901742651-6b353164caf3?auto=format&amp;fit=crop&amp;w=500&amp;q=82" alt=""><span class="orbit-place">Lusail</span><span class="orbit-country">Marina life</span></a>
+        <a class="orbit-destination" href="destinations.html#inland-sea" data-orbit-card="inland-sea"><img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&amp;fit=crop&amp;w=500&amp;q=82" alt=""><span class="orbit-place">Inland Sea</span><span class="orbit-country">Dunes & water</span></a>
+        <div class="orbit-dots" role="group" aria-label="Select featured destination">
+          <button type="button" class="is-selected" data-orbit-target="doha" aria-label="Select Doha"></button>
+          <button type="button" data-orbit-target="lusail" aria-label="Select Lusail"></button>
+          <button type="button" data-orbit-target="inland-sea" aria-label="Select Inland Sea"></button>
+        </div>
+      </div>
+      <div class="hero-caption"><span>DOHA · LUSAIL · THE INLAND SEA</span><span>YOUR QATAR STORY STARTS HERE</span></div>
+    </section>
+
+    <section class="planner-wrap container" id="trip-search" aria-labelledby="planner-title">
+      <div class="planner-heading">
+        <div><p class="eyebrow">YOUR STAY, YOUR WAY</p><h2 id="planner-title">Find your <em>Qatar stay.</em></h2></div>
+        <p class="planner-aside">A good trip starts<br>with one little idea.</p>
+      </div>
+      <form class="quick-planner qatar-search" id="home-planner-form">
+        <label class="quick-field"><span>Destination</span><select name="destination" data-destination-select required><option value="">Choose an area</option></select></label>
+        <label class="quick-field"><span>Check-in</span><input name="departure" type="date" required></label>
+        <label class="quick-field"><span>Check-out</span><input name="return" type="date" required></label>
+        <label class="quick-field"><span>Guests</span><select name="travellers" required><option value="2">2 guests</option><option value="1">1 guest</option><option value="3">3 guests</option><option value="4">4 guests</option><option value="5">5 guests</option><option value="6">6 guests</option></select></label>
+        <button class="button button-dark" type="submit">Search stays <span aria-hidden="true">↗</span></button>
+      </form>
+      <p class="demo-note">Sample stays and rates are for illustration. Search opens a local demo planner—no live availability or reservation.</p>
+    </section>
+
+    <section class="section-shell section-pad qatar-destinations" id="discover" aria-labelledby="destinations-title">
+      <div class="section-heading">
+        <div><p class="section-kicker">SMALL COUNTRY, BIG FEELING</p><h2 id="destinations-title">A few places to <em>begin.</em></h2></div>
+        <a class="text-link" href="destinations.html">Explore all places <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="row g-4 home-destinations" id="home-destination-grid" tabindex="0" aria-label="Featured Qatar destination cards, scroll horizontally"></div>
+    </section>
+
+    <section class="editorial-band qatar-editorial">
+      <div class="container editorial-inner">
+        <p class="section-kicker">BETWEEN THE CITY AND THE SEA</p>
+        <h2>Make room for<br><em>the in-between.</em></h2>
+        <p>Let the day move from coffee in a quiet courtyard to a museum afternoon, then out to the water as the skyline lights up.</p>
+        <a class="button button-light" href="destinations.html">Find your rhythm <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="section-shell section-pad" id="stays" aria-labelledby="stays-title">
+      <div class="section-heading">
+        <div><p class="section-kicker">THOUGHTFUL PLACES TO LAND</p><h2 id="stays-title">Stay a little <em>closer.</em></h2></div>
+        <a class="text-link" href="booking.html#hotels">See all stays <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hotel-grid qatar-home-hotels" id="home-hotel-grid"></div>
+      <p class="demo-note">These are illustrative demo properties, ratings and rates—not live hotel listings or confirmed availability.</p>
+    </section>
+
+    <section class="section-shell section-pad qatar-packages" id="packages" aria-labelledby="packages-title">
+      <div class="section-heading">
+        <div><p class="section-kicker">A LITTLE PLANNING, A LOT OF POSSIBILITY</p><h2 id="packages-title">Qatar, <em>curated.</em></h2></div>
+        <a class="text-link" href="booking.html#packages">View packages <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="package-grid" id="home-package-grid"></div>
+      <p class="demo-note">Illustrative package prices per traveller in INR. Not a quote; flights, visas, taxes and live availability are not included.</p>
+    </section>
+
+    <section class="stay-section qatar-essentials">
+      <div class="container">
+        <div class="section-heading"><div><p class="section-kicker">THE DETAILS MAKE THE DIFFERENCE</p><h2>Travel, <em>well considered.</em></h2></div></div>
+        <div class="row g-4">
+          <article class="col-12 col-md-4"><div class="stay-card"><span class="stay-icon" aria-hidden="true">⌁</span><h3>Local perspective</h3><p>Build your days around neighbourhoods, not just landmarks.</p></div></article>
+          <article class="col-12 col-md-4"><div class="stay-card"><span class="stay-icon" aria-hidden="true">✳</span><h3>Room to choose</h3><p>Compare sample stays and trip styles before you decide.</p></div></article>
+          <article class="col-12 col-md-4"><div class="stay-card"><span class="stay-icon" aria-hidden="true">◌</span><h3>Made for your pace</h3><p>Keep a little space for the moments you didn't plan.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell section-pad reviews-section" aria-labelledby="reviews-title">
+      <p class="section-kicker">NOTES FROM THE IMAGINED ROAD</p>
+      <h2 id="reviews-title">A little note from <em>the road.</em></h2>
+      <p class="demo-note">Illustrative sample reviews for this demo site—not verified customer testimonials.</p>
+      <div class="row g-4 mt-2">
+        <article class="col-12 col-md-4"><blockquote class="review-card"><span aria-hidden="true">★★★★★</span><p>“A beautiful mix of city evenings and a day out in the dunes.”</p><footer>Sample guest note · Doha break</footer></blockquote></article>
+        <article class="col-12 col-md-4"><blockquote class="review-card"><span aria-hidden="true">★★★★★</span><p>“We loved having a few good stay ideas in one place.”</p><footer>Sample guest note · long weekend</footer></blockquote></article>
+        <article class="col-12 col-md-4"><blockquote class="review-card"><span aria-hidden="true">★★★★★</span><p>“The slower plan left space for the best little discoveries.”</p><footer>Sample guest note · Qatar escape</footer></blockquote></article>
+      </div>
+    </section>
+
+    <section class="closing qatar-closing">
+      <div class="container">
+        <p class="eyebrow">YOUR NEXT CHAPTER IS OUT THERE</p>
+        <h2>Let Qatar<br><em>surprise you.</em></h2>
+        <a class="button button-light" href="booking.html">Start planning <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"></footer>
+</body>
+</html>

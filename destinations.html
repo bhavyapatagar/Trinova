@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf6">
+  <meta name="description" content="Explore Qatar destinations with thoughtful travel ideas, neighbourhood highlights and sample prices.">
+  <title>Explore Qatar — Wanderly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Kaushan+Script&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><script src="theme.js?v=2"></script><link rel="stylesheet" href="styles.css?v=24">
+  <script src="site-data.js?v=11" defer></script><script src="script.js?v=11" defer></script>
+</head>
+<body>
+  <header class="site-header"><nav class="navbar navbar-expand-lg container" aria-label="Main navigation">
+    <a class="brand navbar-brand" href="index.html" aria-label="Wanderly home"><span class="brand-mark">w.</span><span>Wanderly<span class="brand-period">.</span></span></a>
+    <button class="menu-toggle navbar-toggler" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span></button>
+    <div class="primary-navigation collapse navbar-collapse" id="primary-navigation"><div class="navbar-nav ms-auto align-items-lg-center">
+      <a class="nav-link" href="index.html">Home</a><a class="nav-link active" aria-current="page" href="destinations.html">Destinations</a><a class="nav-link" href="booking.html#hotels">Hotels</a><a class="nav-link" href="booking.html#packages">Packages</a><a class="nav-link" href="about.html">About</a><a class="nav-link" href="contact.html">Contact</a><a class="button button-dark nav-cta" href="account.html">Sign in <span aria-hidden="true">↗</span></a>
+    </div></div>
+  </nav></header>
+  <main>
+    <section class="page-hero destination-hero"><div class="container">
+      <p class="section-kicker">A COUNTRY OF CONTRASTS</p><h1>Discover <em>Qatar.</em></h1>
+      <p>Move from Doha's old souq to the Lusail waterfront, or head south where dunes meet the sea. Find the places that feel like your kind of trip.</p>
+    </div></section>
+    <section class="container section-pad destination-listing" aria-labelledby="all-destinations-title">
+      <div class="listing-intro"><div><p class="section-kicker">MADE FOR YOUR KIND OF TRIP</p><h2 id="all-destinations-title">Choose a place to <em>begin.</em></h2></div><p class="demo-note">Prices are illustrative estimates per person for a 3-day / 2-night itinerary, shown in Indian Rupees (₹). Flights, visas, live availability and actual reservations are excluded.</p></div>
+      <div class="destination-filters">
+        <label class="filter-field"><span class="visually-hidden">Search destinations</span><input id="destination-search" type="search" placeholder="Search a place or activity"></label>
+        <label class="filter-field"><span class="visually-hidden">Filter by trip style</span><select id="destination-category"><option value="">All trip styles</option><option>City</option><option>Waterfront</option><option>Culture</option><option>Desert</option><option>Coast</option></select></label>
+        <p id="destination-count" class="filter-count" aria-live="polite"></p>
+      </div>
+      <p class="visually-hidden" id="trip-cart-status" role="status" aria-live="polite"></p>
+      <div class="row g-4 destination-card-row" id="destination-grid" tabindex="0" aria-label="Destination flashcards, scroll horizontally"></div>
+      <p class="info-note">Visiting hours are provided only where an official schedule was verified. Otherwise, check the attraction or operator directly before travelling; access can change with season, weather, local events and maintenance.</p>
+    </section>
+    <section class="closing"><div class="container"><p class="eyebrow">YOUR TRIP, NOT A TEMPLATE</p><h2>Found a place<br>that <em>feels right?</em></h2><a class="button button-light" href="booking.html#hotels">Find a stay <span aria-hidden="true">↗</span></a></div></section>
+  </main><footer class="site-footer"></footer>
+</body>
+</html>
